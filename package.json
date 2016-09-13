@@ -1,6 +1,6 @@
 {
   "name": "cep-promise",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Busca por CEP integrado diretamente aos serviços dos Correios",
   "main": "dist/cep-promise.js",
   "scripts": {
@@ -13,7 +13,8 @@
     "lint-check": "standard",
     "lint-fix": "standard --fix",
     "build": "babel src --out-dir dist",
-    "prepublish": "npm run build"
+    "prepublish": "npm run build",
+    "preinstall": "node preinstall.js"
   },
   "repository": {
     "type": "git",
